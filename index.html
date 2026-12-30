@@ -22,19 +22,89 @@
   <link rel="stylesheet" href="styles.css?v=7">
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"HomeAndConstructionBusiness",
-    "name":"Cimes Multiservices",
-    "url":"https://cimesmultiservices.pages.dev/",
-    "telephone":"+33607567255",
-    "email":"cimesmultiservices@gmail.com",
-    "logo":"https://cimesmultiservices.pages.dev/logo-complet.webp",
-    "image":"https://cimesmultiservices.pages.dev/partage.jpg",
-    "description":"Taille de haies, entretien des espaces verts, maintenance de bâtiments et petits travaux d'habitat.",
-    "makesOffer":[
-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Taille de haies et entretien des espaces verts"}},
-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Maintenance de bâtiments"}},
-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Petits travaux et habitat"}}
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://cimesmultiservices.pages.dev/#business",
+        "name": "Cimes Multiservices",
+        "url": "https://cimesmultiservices.pages.dev/",
+        "telephone": "+33607567255",
+        "email": "cimesmultiservices@gmail.com",
+        "description": "Cimes Multiservices accompagne particuliers, professionnels et propriétaires pour l'entretien des espaces verts, la maintenance courante des bâtiments et les petits travaux d'habitat.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cimesmultiservices.pages.dev/logo-complet.webp"
+        },
+        "image": [
+          "https://cimesmultiservices.pages.dev/partage.jpg",
+          "https://cimesmultiservices.pages.dev/taille-haie.webp",
+          "https://cimesmultiservices.pages.dev/karcher-carte.webp",
+          "https://cimesmultiservices.pages.dev/photo-pose-parquet.webp"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+33607567255",
+          "email": "cimesmultiservices@gmail.com",
+          "contactType": "customer service",
+          "availableLanguage": "French"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Prestations de Cimes Multiservices",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "Espaces verts",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Taille de haies et arbustes",
+                    "description": "Taille de haies, arbustes et haies hautes sur perche."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Débroussaillage et entretien de jardins"
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Maintenance de bâtiments",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Entretien courant intérieur et extérieur",
+                    "description": "Petites réparations et remise en état."
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Habitat et rénovation",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Petits travaux d'habitat",
+                    "description": "Réparations, montage, installation, finitions et petits aménagements."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
     ]
   }
   </script>
