@@ -233,3 +233,45 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .pending .service-copy{padding:2rem}.pending h3,.pending p,.pending strong,.pending .num{color:#fff}.pending .num,.pending strong{color:#C5F26B}
 
 .hero{display:block;min-height:0}.hero-img{display:block;width:100%;height:auto}.hero-content{padding:2.5rem 0 3rem}.hero-note{margin-top:2rem}.scroll-cue{display:none}
+
+
+/* Hero : image de fond avec contenu superposé */
+.hero{
+  display:flex;
+  align-items:center;
+  position:relative;
+  min-height:min(760px, calc(100svh - 88px));
+  overflow:hidden;
+  color:#fff;
+  background-color:var(--forest);
+  background-image:
+    linear-gradient(90deg, rgba(5,22,15,.88) 0%, rgba(5,22,15,.72) 48%, rgba(5,22,15,.28) 100%),
+    url("entete.webp");
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  width:var(--wrap);
+  max-width:1200px;
+  margin:0 auto;
+  padding:7rem 0 8rem;
+}
+.hero-note{margin-top:2rem}
+.scroll-cue{display:flex}
+@media(max-width:680px){
+  .hero{
+    display:flex;
+    min-height:640px;
+    background-image:
+      linear-gradient(90deg, rgba(5,22,15,.82), rgba(5,22,15,.48)),
+      url("entete-mobile.webp");
+    background-position:center;
+  }
+  .hero-content{padding:5rem 0 6rem}
+  .hero h1{font-size:clamp(2.35rem,10vw,3.4rem)}
+  .hero-note{margin-top:2rem}
+  .scroll-cue{display:none}
+}
