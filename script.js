@@ -34,14 +34,4 @@
   const year = document.querySelector('#year');
   if (year) year.textContent = new Date().getFullYear();
 })();
-(()=>{
-const r=Math.random;
-document.querySelectorAll('[data-n]').forEach(b=>{const d=b.classList.contains('fx-drops');for(let k=0;k<+b.dataset.n;k++){const i=document.createElement('i');i.style.cssText=d?`left:66%;top:89%;--x:${r()*90-45}px;--y:${-r()*40}px;animation-delay:${-r()}s`:`left:${40+r()*55}%;top:${b.closest('.hero')?8+r()*30:55+r()*15}%;animation-delay:${-r()*3}s`;b.append(i)}});
-const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));
-document.querySelectorAll('.hero,.service-image').forEach(e=>io.observe(e));
-const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}));
-document.querySelectorAll('.benefit,.service-card').forEach(e=>{e.classList.add('reveal');rv.observe(e)});
-const m=document.querySelector('.motion');
-m?.addEventListener('click',()=>{const p=document.documentElement.classList.toggle('paused');m.setAttribute('aria-pressed',p);m.textContent=p?'Relancer les animations':'Mettre en pause les animations'});
 document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{const s=document.querySelector('[name=Prestation]');if(s)s.value=a.dataset.service}));
-})();

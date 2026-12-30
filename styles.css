@@ -224,3 +224,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @keyframes flow{to{background-position:14px 8px}}
 @keyframes clean{80%{background-size:100% 100%;opacity:1}to{background-size:100% 100%;opacity:0}}
 @media(prefers-reduced-motion:reduce){.fx,.motion{display:none}*{animation:none!important}.reveal{opacity:1;transform:none;transition:none}}
+
+/* Animations désactivées */
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.service-card:hover .service-image img{transform:none}
+
+.service-card.pending{background:linear-gradient(150deg,#1D5C43,#0C231C);border-radius:14px;display:flex;align-items:center;min-height:280px}
+.pending .service-copy{padding:2rem}.pending h3,.pending p,.pending strong,.pending .num{color:#fff}.pending .num,.pending strong{color:#C5F26B}
