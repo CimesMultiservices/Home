@@ -231,3 +231,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 .service-card.pending{background:linear-gradient(150deg,#1D5C43,#0C231C);border-radius:14px;display:flex;align-items:center;min-height:280px}
 .pending .service-copy{padding:2rem}.pending h3,.pending p,.pending strong,.pending .num{color:#fff}.pending .num,.pending strong{color:#C5F26B}
+
+.hero{display:block;min-height:0}.hero-img{display:block;width:100%;height:auto}.hero-content{padding:2.5rem 0 3rem}.hero-note{margin-top:2rem}.scroll-cue{display:none}
