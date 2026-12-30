@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cimesmultiservices.pages.dev/sitemap.xml
