@@ -1,15 +1,22 @@
-# Cimes Multiservices — version premium
+Cimes Multiservices — optimisation SEO HTML
 
-## Publication
-1. Décompressez l'archive.
-2. Copiez le contenu du dossier `cimes-multiservices-premium` à la racine du dépôt GitHub relié à Cloudflare Pages.
-3. Vérifiez que `index.html` est bien à la racine.
-4. Faites un commit et poussez les changements. Cloudflare Pages redéploiera le site.
+DEPLOIEMENT
+1. Decompresser cette archive a la racine du depot Cloudflare Pages.
+2. Verifier que index.html est a la racine puis commit/push.
+3. Apres publication, ouvrir les 3 pages de prestations et les pages legales.
+4. Soumettre https://cimesmultiservices.pages.dev/sitemap.xml dans Google Search Console.
 
-## Analytics Cloudflare
-Dans Cloudflare Dashboard > Web Analytics, ajoutez le site `cimesmultiservices.pages.dev`, copiez le script officiel fourni par Cloudflare, puis collez-le à l'emplacement du commentaire Analytics situé juste avant `</body>` dans `index.html`. Aucun token n'a été inventé.
+AVANT PUBLICATION — IMPORTANT
+- Completer les champs [A RENSEIGNER] des mentions legales avec les informations juridiques exactes.
+- Completer dans la politique de confidentialite l'identite du responsable de traitement et la duree de conservation des e-mails.
+- Le choix de Crolles dans le balisage local ne remplace pas l'adresse officielle de l'entreprise. Si l'entreprise ne recoit pas de clients a cette adresse, verifier si l'adresse doit etre masquee et utiliser une zone desservie plutot qu'une fausse adresse.
+- Verifier que les services et descriptions correspondent exactement aux prestations effectivement proposees.
 
-## Avant mise en ligne
-Les mentions légales restent à compléter avec les informations juridiques exactes de l'entreprise. Vérifiez aussi que chaque prestation présentée correspond bien aux services réellement proposés.
+GOOGLE SEARCH CONSOLE
+Le fichier google5940973a819be921.html est conserve dans cette archive. Sa presence ne prouve pas que la propriete est validee : verifier le statut dans Search Console puis soumettre le sitemap.
 
-Le formulaire ouvre le logiciel e-mail du visiteur : il ne stocke ni n'envoie directement les données depuis le site.
+GOOGLE BUSINESS PROFILE ET AVIS
+Ces actions necessitent une connexion et une gestion depuis le compte Google de l'entreprise. Aucune fiche, aucun avis et aucun lien externe n'ont ete crees artificiellement.
+
+FORMULAIRE
+Le formulaire continue a preparer un e-mail dans la messagerie du visiteur. Il ne transmet pas directement les demandes depuis le site.
