@@ -292,4 +292,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .galerie-metier img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .galerie-metier figcaption{padding:14px 18px;font-weight:700;color:#0c231c}
 @media(max-width:800px){.galerie-metier,.galerie-metier.n2{grid-template-columns:1fr;padding-top:32px}}
-.galerie-metier.n1{grid-template-columns:1fr;max-width:1000px;gap:28px}
+.galerie-metier a{display:block;cursor:zoom-in}
+.galerie-metier figcaption{font-size:.9rem;line-height:1.4;padding:10px 14px}
