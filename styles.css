@@ -284,3 +284,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .navigation a { min-height: 44px; display: flex; align-items: center; }
   .header-phone { min-height: 44px; display: inline-flex; align-items: center; }
 }
+
+/* Galeries des pages métier */
+.galerie-metier{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-block:56px 0}
+.galerie-metier.n2{grid-template-columns:repeat(2,1fr)}
+.galerie-metier figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 30px #0c231c1a}
+.galerie-metier img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.galerie-metier figcaption{padding:14px 18px;font-weight:700;color:#0c231c}
+@media(max-width:800px){.galerie-metier,.galerie-metier.n2{grid-template-columns:1fr;padding-top:32px}}
