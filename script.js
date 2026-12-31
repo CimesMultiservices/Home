@@ -21,14 +21,22 @@
     menuButton?.setAttribute('aria-label', 'Ouvrir le menu');
   }));
 
-  form?.addEventListener('submit', event => {
+  form?.addEventListener('submit', async event => {
     event.preventDefault();
     if (!form.reportValidity()) return;
-    const values = [...new FormData(form)].map(([key, value]) => `${key} : ${value}`).join('\n\n');
-    const subject = encodeURIComponent('Demande de devis — Cimes Multiservices');
-    const body = encodeURIComponent(`Bonjour,\n\nJe souhaite vous contacter au sujet de la demande suivante :\n\n${values}\n\nCordialement.`);
-    status.textContent = 'Votre messagerie va s’ouvrir. Vérifiez le message puis envoyez-le pour transmettre votre demande.';
-    window.location.href = `mailto:cimesmultiservices@gmail.com?subject=${subject}&body=${body}`;
+    const button = form.querySelector('[type=submit]');
+    button.disabled = true;
+    status.textContent = 'Envoi en cours…';
+    try {
+      const response = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      const result = await response.json();
+      if (!response.ok || !result.success) throw new Error();
+      form.reset();
+      status.textContent = 'Merci, votre demande a bien été envoyée.';
+    } catch {
+      status.textContent = 'L’envoi a échoué. Appelez-nous au 06 07 56 72 55 ou écrivez à cimesmultiservices@gmail.com.';
+    }
+    button.disabled = false;
   });
 
   const year = document.querySelector('#year');

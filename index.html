@@ -211,16 +211,19 @@
             <a class="button button-lime contact-call" href="tel:+33607567255">Appeler maintenant ↗</a>
             <a class="save-contact" href="cimes-multiservices.vcf" download>Ajouter aux contacts +</a>
           </aside>
-          <form class="quote-form" id="quote-form">
+          <form class="quote-form" id="quote-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="d610680c-3d0e-4e37-adca-c23e272ed684">
+            <input type="hidden" name="subject" value="Demande de devis — site Cimes Multiservices">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
             <div class="form-title"><span>VOTRE DEMANDE</span><h3>Décrivez votre projet</h3></div>
             <label>Nom et prénom<input name="Nom" autocomplete="name" required></label>
             <label>Téléphone<input name="Téléphone" type="tel" autocomplete="tel" required></label>
-            <label class="full">Adresse e-mail<input name="E-mail" type="email" autocomplete="email" required></label>
+            <label class="full">Adresse e-mail<input name="email" type="email" autocomplete="email" required></label>
             <label>Prestation<select name="Prestation"><option>Espaces verts</option><option>Maintenance de bâtiments</option><option>Habitat et rénovation</option><option>Autre demande</option></select></label>
             <label>Adresse du chantier<input name="Adresse du chantier" autocomplete="street-address"></label>
             <label class="full">Votre message<textarea name="Message" rows="5" required placeholder="Décrivez brièvement votre besoin..."></textarea></label>
-            <button class="button button-dark full" type="submit">Préparer ma demande par e-mail <span>↗</span></button>
-            <p class="form-note full">Votre messagerie s'ouvrira avec votre demande préremplie. Vous pourrez vérifier le message puis l'envoyer.</p>
+            <button class="button button-dark full" type="submit">Envoyer ma demande <span>↗</span></button>
+            <p class="form-note full">Vos informations servent à répondre à votre demande et transitent par Web3Forms. <a href="confidentialite.html">Confidentialité</a></p>
             <p class="form-status full" id="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -237,7 +240,7 @@
     <div class="footer-bottom"><span>© <span id="year"></span> Cimes Multiservices. Tous droits réservés.</span><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="#haut">Retour en haut ↑</a></div>
   </footer>
   <a class="mobile-call" href="tel:+33607567255">Appeler Cimes Multiservices · 06 07 56 72 55</a>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=12" defer></script>
   <!-- Cloudflare Web Analytics : ajouter ici le script officiel et le token fournis dans le tableau de bord Cloudflare. -->
 </body>
 </html>
